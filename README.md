@@ -12,7 +12,7 @@
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 
-🧠 **Analytics Engineer | SQL • Python • Airflow • GitLab**  
+🧠 **I do Analytics + Engineering | SQL • Python • Airflow • GitLab**  
 
 I take requirements and turn them into usable data — understand what KPIs need to be tracked, fix gaps where data doesn’t exist, build dbt models and pipelines, and make sure the final tables are correct and ready for analysis and reporting.
 
