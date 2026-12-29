@@ -1,57 +1,55 @@
-# 👋 Hi, I'm Prachi  
+# 👋 Hi, I'm Prachi
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+I turn business questions into clear metrics, dashboards and insights that help teams make better decisions. I also build the pipelines and data models behind them, so the numbers stay reliable.
+
+## 🚀 What I Do
+
+- User journey and funnel analysis, drop-off identification, event data analysis and A/B testing
+- KPI definition, sales and revenue trend analysis, cost optimization and data reconciliation
+- Dashboarding & Reporting: interactive dashboards and automated recurring reports
+- Stakeholder Collaboration: converting requirements from business teams into usable data and actionable insights
+- ETL pipelines, dbt models and workflow automation
+
+## 🛠️ Skills
+
+**Analytics & Visualization**
+
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=databricks&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
+![Excel](https://img.shields.io/badge/Advanced%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+**AI & Tools**
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apache-airflow&logoColor=white)
 ![dbt](https://img.shields.io/badge/dbt-FC4E2A?style=for-the-badge&logo=dbt&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
-![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
-![AWS Glue](https://img.shields.io/badge/AWS%20Glue-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Amazon Athena](https://img.shields.io/badge/Amazon%20Athena-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Amazon Redshift](https://img.shields.io/badge/Amazon%20Redshift-8C4FFF?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Trino](https://img.shields.io/badge/Trino-DD6B20?style=for-the-badge&logo=trino&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
 
-🧠 **I do Analytics + Engineering | SQL • Python • Airflow • GitLab • Amazon S3 • PySpark **  
 
-I take requirements and turn them into usable data — understand what KPIs need to be tracked, fix gaps where data doesn’t exist, build dbt models and pipelines, and make sure the final tables are correct and ready for analysis and reporting.
+## 🧩 How I Think
 
-### 🚀 What I Do  
-
-- Build and automate ETL pipelines (Airflow + Python)  
-- Design clean, analysis-ready data models  
-- Work with SQL-heavy transformations and business logic  
-- Translate messy data into clear, actionable insights  
-- Work on tool migrations (Amazon Redshift → Trino, Zoho → SAP)  
-
-### 🧩 How I Think  
-
-I focus on:  
-
+- Start with the business question, then decide the data and metrics
 - Clarity over complexity  
 - Define data flow based on actual requirements  
 - Reliable pipelines > quick fixes  
 - Metrics and calculations that actually make sense for the business
-- Ensuring clean data flow so analysis is reliable  
+- Reliable data first, analysis next  
 
-### 📈 Currently  
 
-- Exploring data engineering + AI use cases    
-- Moving repeated logic (joins, heavy calculations) into dbt models or automations so it’s defined once instead of being rewritten in every analysis
+## 📈 Currently Exploring
 
-<!-- 
+AI use cases in analytics that save time and make reporting and analysis more reliable
 
-### 🛠️ Tech Stack  
-
-- **Languages:** Python, SQL  
-- **Transformation:** dbt  
-- **Orchestration:** Apache Airflow  
-- **Databases/Warehouse:** PostgreSQL, BigQuery (basics)  
-- **Visualization:** Power BI, Tableau
-
--->
+![GitHub Streak](https://streak-stats.demolab.com/?user=CodeCrafterX9&hide_border=false)
